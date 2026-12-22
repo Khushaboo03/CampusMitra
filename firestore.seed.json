@@ -1,0 +1,412 @@
+{
+  "rooms": [
+    {
+      "room_id": "EL-101",
+      "room_name": "Power Electronics & Drives Lab",
+      "department": "Electrical Engineering",
+      "floor": 0,
+      "unity_node_id": "N_EL_101"
+    },
+    {
+      "room_id": "EL-102",
+      "room_name": "Electrical Measurement & Control Lab",
+      "department": "Electrical Engineering",
+      "floor": 0,
+      "unity_node_id": "N_EL_102"
+    },
+    {
+      "room_id": "EL-103",
+      "room_name": "One Room",
+      "department": "Electrical Engineering",
+      "floor": 0,
+      "unity_node_id": "N_EL_103"
+    },
+    {
+      "room_id": "EL-104",
+      "room_name": "Switchgear & Protection Lab",
+      "department": "Electrical Engineering",
+      "floor": 0,
+      "unity_node_id": "N_EL_104"
+    },
+    {
+      "room_id": "EL-105",
+      "room_name": "Analog & Digital Circuit Lab",
+      "department": "Electrical Engineering",
+      "floor": 0,
+      "unity_node_id": "N_EL_105"
+    },
+    {
+      "room_id": "EL-106",
+      "room_name": "Girls Common Room",
+      "department": "Common",
+      "floor": 0,
+      "unity_node_id": "N_EL_106"
+    },
+    {
+      "room_id": "ENT-107",
+      "room_name": "PG Classroom",
+      "department": "Electronics & Telecommunication",
+      "floor": 0,
+      "unity_node_id": "N_ENT_107"
+    },
+    {
+      "room_id": "EL-108",
+      "room_name": "Computational Lab",
+      "department": "Electrical Engineering",
+      "floor": 0,
+      "unity_node_id": "N_EL_108"
+    },
+    {
+      "room_id": "FAC-GF",
+      "room_name": "Faculty Room",
+      "department": "Electrical Engineering",
+      "floor": 0,
+      "unity_node_id": "N_FAC_GF"
+    },
+    {
+      "room_id": "EL-110",
+      "room_name": "Electrical Machines - I Lab",
+      "department": "Electrical Engineering",
+      "floor": 0,
+      "unity_node_id": "N_EL_110"
+    },
+    {
+      "room_id": "EL-111",
+      "room_name": "Electrical Machines - II Lab",
+      "department": "Electrical Engineering",
+      "floor": 0,
+      "unity_node_id": "N_EL_111"
+    },
+    {
+      "room_id": "AI-201",
+      "room_name": "Machine Learning Lab",
+      "department": "AI & Data Science",
+      "floor": 1,
+      "unity_node_id": "N_AI_201"
+    },
+    {
+      "room_id": "AI-202",
+      "room_name": "Deep Learning Lab",
+      "department": "AI & Data Science",
+      "floor": 1,
+      "unity_node_id": "N_AI_202"
+    },
+    {
+      "room_id": "CSE-203",
+      "room_name": "Classroom 8",
+      "department": "Computer Engineering",
+      "floor": 1,
+      "unity_node_id": "N_CSE_203"
+    },
+    {
+      "room_id": "ENT-205",
+      "room_name": "Classroom - 2",
+      "department": "Electronics & Telecommunication",
+      "floor": 1,
+      "unity_node_id": "N_ENT_205"
+    },
+    {
+      "room_id": "EL-206",
+      "room_name": "Classroom - 6",
+      "department": "Electrical Engineering",
+      "floor": 1,
+      "unity_node_id": "N_EL_206"
+    },
+    {
+      "room_id": "EL-207",
+      "room_name": "HOD Electrical Engg",
+      "department": "Electrical Engineering",
+      "floor": 1,
+      "unity_node_id": "N_EL_207"
+    },
+    {
+      "room_id": "CR-208",
+      "room_name": "Classroom - 7",
+      "department": "Common",
+      "floor": 1,
+      "unity_node_id": "N_CR_208"
+    },
+    {
+      "room_id": "AI-209",
+      "room_name": "Artificial Intelligence Lab",
+      "department": "AI & Data Science",
+      "floor": 1,
+      "unity_node_id": "N_AI_209"
+    },
+    {
+      "room_id": "AI-210",
+      "room_name": "Data Science Lab",
+      "department": "AI & Data Science",
+      "floor": 1,
+      "unity_node_id": "N_AI_210"
+    },
+    {
+      "room_id": "AI-311",
+      "room_name": "Classroom - 3",
+      "department": "AI & Data Science",
+      "floor": 2,
+      "unity_node_id": "N_AI_311"
+    },
+    {
+      "room_id": "AI-301",
+      "room_name": "Project Lab",
+      "department": "AI & Data Science",
+      "floor": 2,
+      "unity_node_id": "N_AI_301"
+    },
+    {
+      "room_id": "CSE-302",
+      "room_name": "CSE-302 (C) Classroom - 5",
+      "department": "Computer Engineering",
+      "floor": 2,
+      "unity_node_id": "N_CSE_302"
+    },
+    {
+      "room_id": "AI-303",
+      "room_name": "Faculty Room",
+      "department": "AI & Data Science",
+      "floor": 2,
+      "unity_node_id": "N_AI_303"
+    },
+    {
+      "room_id": "CSE-304",
+      "room_name": "CSE-304 (C) Classroom - 6",
+      "department": "Computer Engineering",
+      "floor": 2,
+      "unity_node_id": "N_CSE_304"
+    },
+    {
+      "room_id": "CSE-305",
+      "room_name": "Classroom - 7",
+      "department": "Computer Engineering",
+      "floor": 2,
+      "unity_node_id": "N_CSE_305"
+    },
+    {
+      "room_id": "AL-309",
+      "room_name": "AL-309 Classroom - 2",
+      "department": "AI & Data Science",
+      "floor": 2,
+      "unity_node_id": "N_AL_309"
+    },
+    {
+      "room_id": "AI-310",
+      "room_name": "Programming Lab",
+      "department": "AI & Data Science",
+      "floor": 2,
+      "unity_node_id": "N_AI_310"
+    },
+    {
+      "room_id": "CSE-AI-306",
+      "room_name": "CSE & AI - 306/306A Internet of Things Lab",
+      "department": "Computer & AI",
+      "floor": 2,
+      "unity_node_id": "N_CSE_AI_306"
+    },
+    {
+      "room_id": "DEPT-OFFICE",
+      "room_name": "Department Office",
+      "department": "Computer & AI",
+      "floor": 2,
+      "unity_node_id": "N_DEPT_OFFICE"
+    },
+    {
+      "room_id": "AI-307",
+      "room_name": "Classroom - 1",
+      "department": "AI & Data Science",
+      "floor": 2,
+      "unity_node_id": "N_AI_307"
+    },
+    {
+      "room_id": "AI-308",
+      "room_name": "HOD Cabin",
+      "department": "AI & Data Science",
+      "floor": 2,
+      "unity_node_id": "N_AI_308"
+    },
+    {
+      "room_id": "CS-LAB-1",
+      "room_name": "Computer Lab 1",
+      "department": "Computer Engineering",
+      "floor": 1,
+      "unity_node_id": "Node_CS_Lab_1"
+    },
+    {
+      "room_id": "CS-101",
+      "room_name": "CS Classroom 101",
+      "department": "Computer Engineering",
+      "floor": 1,
+      "unity_node_id": "Node_CS_101"
+    }
+  ],
+  "teacher_locations": [
+    {
+      "teacher_id": "hod-electrical",
+      "name": "Dr. V. K. Sharma (HOD Electrical)",
+      "department": "Electrical Engineering",
+      "current_room_id": "EL-207",
+      "status": "In College"
+    },
+    {
+      "teacher_id": "hod-ai",
+      "name": "Dr. M. S. Otari (HOD AI & DS)",
+      "department": "AI & Data Science",
+      "current_room_id": "AI-308",
+      "current_room_name": "HOD Cabin",
+      "status": "In College",
+      "location_sharing_enabled": true
+    },
+    {
+      "teacher_id": "teacher-nlp-adhatrao",
+      "name": "Prof. A. S. Adhatrao",
+      "department": "AI & Data Science",
+      "current_room_id": "AI-201",
+      "current_room_name": "Machine Learning Lab",
+      "status": "In College",
+      "location_sharing_enabled": true
+    },
+    {
+      "teacher_id": "teacher-acv-chanderki",
+      "name": "Prof. G. N. Chanderki",
+      "department": "AI & Data Science",
+      "current_room_id": "AI-209",
+      "current_room_name": "Artificial Intelligence Lab",
+      "status": "In College",
+      "location_sharing_enabled": true
+    },
+    {
+      "teacher_id": "teacher-de-sangolgi",
+      "name": "Prof. V. A. Sangolgi",
+      "department": "AI & Data Science",
+      "current_room_id": "AI-301",
+      "current_room_name": "Project Lab",
+      "status": "In College",
+      "location_sharing_enabled": true
+    },
+    {
+      "teacher_id": "teacher-fsd-swami",
+      "name": "Prof. G. N. Swami",
+      "department": "AI & Data Science",
+      "current_room_id": "AI-202",
+      "current_room_name": "Deep Learning Lab",
+      "status": "In College",
+      "location_sharing_enabled": true
+    },
+    {
+      "teacher_id": "teacher-bct-sanmukh",
+      "name": "Prof. S. G. Sanmukh",
+      "department": "AI & Data Science",
+      "current_room_id": "AI-210",
+      "current_room_name": "Data Science Lab",
+      "status": "In College",
+      "location_sharing_enabled": true
+    },
+    {
+      "teacher_id": "teacher-ipr-aherwadi",
+      "name": "Prof. N. B. Aherwadi",
+      "department": "AI & Data Science",
+      "current_room_id": "AI-310",
+      "current_room_name": "Programming Lab",
+      "status": "In College",
+      "location_sharing_enabled": true
+    },
+    {
+      "teacher_id": "teacher-ayesha-khan",
+      "name": "Prof. Langote",
+      "department": "Computer Science Engineering",
+      "current_room_id": "",
+      "status": "Not In College"
+    },
+    {
+      "teacher_id": "prof-sharma-demo",
+      "name": "Prof. S. S. More",
+      "department": "Computer Engineering",
+      "current_room_id": "CSE-203",
+      "status": "In College"
+    }
+  ],
+  "qr_checkpoints": [
+    {
+      "qr_payload": "CAMPUS:LOC:CS-ENTRANCE",
+      "checkpoint_name": "Campus Main Entrance Gate",
+      "unity_node_id": "N001"
+    },
+    {
+      "qr_payload": "CAMPUS:LOC:EL-101",
+      "checkpoint_name": "Power Electronics & Drives Lab Checkpoint",
+      "unity_node_id": "N_EL_101"
+    },
+    {
+      "qr_payload": "CAMPUS:LOC:AI-201",
+      "checkpoint_name": "Machine Learning Lab Checkpoint",
+      "unity_node_id": "N_AI_201"
+    },
+    {
+      "qr_payload": "CAMPUS:LOC:AI-301",
+      "checkpoint_name": "AI Project Lab Checkpoint",
+      "unity_node_id": "N_AI_301"
+    },
+    {
+      "qr_payload": "CAMPUS:LOC:CS-101",
+      "checkpoint_name": "Classroom Lobby Checkpoint",
+      "unity_node_id": "N_CSE_203"
+    },
+    {
+      "qr_payload": "CAMPUS:LOC:CS-LAB-1",
+      "checkpoint_name": "Computer Lab 1 Gate",
+      "unity_node_id": "N_EL_108"
+    }
+  ],
+  "timetable": [
+    {
+      "room_id": "EL-101",
+      "room_name": "Power Electronics & Drives Lab",
+      "day_of_week": "Monday",
+      "start_time": "09:00 AM",
+      "end_time": "11:00 AM",
+      "subject": "Power Electronics Practical",
+      "teacher_name": "Dr. V. K. Sharma",
+      "is_occupied": true
+    },
+    {
+      "room_id": "AI-201",
+      "room_name": "Machine Learning Lab",
+      "day_of_week": "Monday",
+      "start_time": "10:00 AM",
+      "end_time": "12:00 PM",
+      "subject": "Deep Learning and Neural Nets",
+      "teacher_name": "Dr. Neha Verma",
+      "is_occupied": true
+    },
+    {
+      "room_id": "CSE-203",
+      "room_name": "Classroom 8",
+      "day_of_week": "Monday",
+      "start_time": "09:00 AM",
+      "end_time": "10:00 AM",
+      "subject": "Data Structures & Algorithms",
+      "teacher_name": "Prof. Sharma",
+      "is_occupied": true
+    },
+    {
+      "room_id": "CS-101",
+      "room_name": "CS Classroom 101",
+      "day_of_week": "Monday",
+      "start_time": "09:00 AM",
+      "end_time": "10:00 AM",
+      "subject": "Data Structures & Algorithms",
+      "teacher_name": "Prof. Sharma",
+      "is_occupied": true
+    },
+    {
+      "room_id": "CS-LAB-1",
+      "room_name": "Computer Lab 1",
+      "day_of_week": "Monday",
+      "start_time": "09:00 AM",
+      "end_time": "11:00 AM",
+      "subject": "Operating Systems Practical",
+      "teacher_name": "Dr. Ayesha Khan",
+      "is_occupied": true
+    }
+  ]
+}

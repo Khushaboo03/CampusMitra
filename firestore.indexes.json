@@ -1,0 +1,9 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "rooms",
+      "queryScope": "COLLECTION",
+      "fields": [{ "fieldPath": "room_id", "order": "ASCENDING" }]
+    }
+  ]
+}

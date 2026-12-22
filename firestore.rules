@@ -1,0 +1,42 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function userDoc() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+
+    function isAdmin() {
+      return signedIn() && userDoc().role == 'Administrator';
+    }
+
+    function isTeacher() {
+      return signedIn() && userDoc().role == 'Teacher';
+    }
+
+    match /users/{userId} {
+      allow read: if signedIn();
+      allow create: if signedIn() && request.auth.uid == userId;
+      allow update, delete: if isAdmin() || request.auth.uid == userId;
+    }
+
+    match /rooms/{id} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /qr_checkpoints/{id} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /teacher_locations/{teacherId} {
+      allow read: if signedIn();
+      allow create, update: if isAdmin() || (isTeacher() && request.auth.uid == teacherId);
+      allow delete: if isAdmin();
+    }
+  }
+}
